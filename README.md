@@ -16,26 +16,26 @@ eMobility VMSP OCPI APIs. This set of APIs are for North Americas Region. These 
 If you are building with .NET CLI tools then you can also use the following command:
 
 ```bash
-dotnet add package sdksio.VmspSDK --version 0.0.1
+dotnet add package sdksio.VmspSDK --version 1.0.0
 ```
 
 You can also view the package at:
-https://www.nuget.org/packages/sdksio.VmspSDK/0.0.1
+https://www.nuget.org/packages/sdksio.VmspSDK/1.0.0
 
 ## Initialize the API Client
 
-**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/client.md)
+**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/client.md)
 
 The following parameters are configurable for the API Client:
 
 | Parameter | Type | Description |
 |  --- | --- | --- |
 | Url | `Models.UrlEnum` | This variable specifies the type of environment. Environments:<br><br>* `api.shell.com/na/ev` - Production<br>* `api-test.shell.com/na/ev` - TEST<br>*Default*: `UrlEnum.Enum_apitestshellcomnaev` |
-| Environment | [`Environment`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/README.md#environments) | The API environment. <br> **Default: `Environment.Production`** |
+| Environment | [`Environment`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/README.md#environments) | The API environment. <br> **Default: `Environment.Production`** |
 | Timeout | `TimeSpan` | Http client timeout.<br>*Default*: `TimeSpan.FromSeconds(100)` |
-| HttpClientConfiguration | [`Action<HttpClientConfiguration.Builder>`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/http-client-configuration-builder.md) | Action delegate that configures the HTTP client by using the HttpClientConfiguration.Builder for customizing API call settings.<br>*Default*: `new HttpClient()` |
-| BearerAuthorizationCredentials | [`BearerAuthorizationCredentials`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/auth/oauth-2-bearer-token.md) | The Credentials Setter for OAuth 2 Bearer token |
-| OcpiAuthorizationCredentials | [`OcpiAuthorizationCredentials`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/auth/custom-header-signature.md) | The Credentials Setter for Custom Header Signature |
+| HttpClientConfiguration | [`Action<HttpClientConfiguration.Builder>`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/http-client-configuration-builder.md) | Action delegate that configures the HTTP client by using the HttpClientConfiguration.Builder for customizing API call settings.<br>*Default*: `new HttpClient()` |
+| BearerAuthorizationCredentials | [`BearerAuthorizationCredentials`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/auth/oauth-2-bearer-token.md) | The Credentials Setter for OAuth 2 Bearer token |
+| OcpiAuthorizationCredentials | [`OcpiAuthorizationCredentials`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/auth/custom-header-signature.md) | The Credentials Setter for Custom Header Signature |
 
 The API client can be initialized as follows:
 
@@ -85,7 +85,7 @@ var client = EMobilityVMSPOCPIAPIsClient
     .FromConfiguration(configuration.GetSection("EMobilityVMSPOCPIAPIs"));
 ```
 
-See the [Configuration-Based Initialization](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/configuration-based-initialization.md) section for details.
+See the [Configuration-Based Initialization](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/configuration-based-initialization.md) section for details.
 
 ## Environments
 
@@ -101,44 +101,44 @@ The SDK can be configured to use a different environment for making API calls. A
 
 This API uses the following authentication schemes.
 
-* [`bearerAuthorization (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/auth/oauth-2-bearer-token.md)
-* [`ocpiAuthorization (Custom Header Signature)`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/auth/custom-header-signature.md)
+* [`bearerAuthorization (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/auth/oauth-2-bearer-token.md)
+* [`ocpiAuthorization (Custom Header Signature)`](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/auth/custom-header-signature.md)
 
 ## List of APIs
 
-* [CD Rs PULL](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/cd-rs-pull.md)
-* [CD Rs PUSH](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/cd-rs-push.md)
-* [Commands Callback](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/commands-callback.md)
-* [Locations PULL](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/locations-pull.md)
-* [Locations PUSH](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/locations-push.md)
-* [Sessions PULL](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/sessions-pull.md)
-* [Sessions PUSH](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/sessions-push.md)
-* [Tariffs PULL](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/tariffs-pull.md)
-* [Tariffs PUSH](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/tariffs-push.md)
-* [Account](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/account.md)
-* [Commands](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/controllers/commands.md)
+* [CD Rs PULL](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/cd-rs-pull.md)
+* [CD Rs PUSH](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/cd-rs-push.md)
+* [Commands Callback](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/commands-callback.md)
+* [Locations PULL](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/locations-pull.md)
+* [Locations PUSH](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/locations-push.md)
+* [Sessions PULL](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/sessions-pull.md)
+* [Sessions PUSH](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/sessions-push.md)
+* [Tariffs PULL](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/tariffs-pull.md)
+* [Tariffs PUSH](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/tariffs-push.md)
+* [Account](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/account.md)
+* [Commands](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/controllers/commands.md)
 
 ## SDK Infrastructure
 
 ### Configuration
 
-* [Configuration-Based Initialization](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/configuration-based-initialization.md)
-* [HttpClientConfiguration](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/http-client-configuration.md)
-* [HttpClientConfigurationBuilder](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/http-client-configuration-builder.md)
-* [ProxyConfigurationBuilder](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/proxy-configuration-builder.md)
+* [Configuration-Based Initialization](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/configuration-based-initialization.md)
+* [HttpClientConfiguration](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/http-client-configuration.md)
+* [HttpClientConfigurationBuilder](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/http-client-configuration-builder.md)
+* [ProxyConfigurationBuilder](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/proxy-configuration-builder.md)
 
 ### HTTP
 
-* [HttpCallback](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/http-callback.md)
-* [HttpContext](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/http-context.md)
-* [HttpRequest](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/http-request.md)
-* [HttpResponse](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/http-response.md)
-* [HttpStringResponse](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/http-string-response.md)
+* [HttpCallback](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/http-callback.md)
+* [HttpContext](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/http-context.md)
+* [HttpRequest](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/http-request.md)
+* [HttpResponse](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/http-response.md)
+* [HttpStringResponse](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/http-string-response.md)
 
 ### Utilities
 
-* [ApiException](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/api-exception.md)
-* [ApiHelper](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/api-helper.md)
-* [CustomDateTimeConverter](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/custom-date-time-converter.md)
-* [UnixDateTimeConverter](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/0.0.1/doc/unix-date-time-converter.md)
+* [ApiException](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/api-exception.md)
+* [ApiHelper](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/api-helper.md)
+* [CustomDateTimeConverter](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/custom-date-time-converter.md)
+* [UnixDateTimeConverter](https://www.github.com/sdks-io/vmsp-sdk-dotnet-sdk/tree/1.0.0/doc/unix-date-time-converter.md)
 
